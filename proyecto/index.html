@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajos del Futuro</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar corregido con logo -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" alt="Logo Asturizaga">
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pags/sobre.html">sobre nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pags/trabajos.html">trabajos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pags/servicios.html">servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pags/contacto.html">contacto</a></li>
+                    <!-- Resto de enlaces -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselMain" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 500px;">
+                <div class="d-flex align-items-center justify-content-center h-100">
+                    <div class="text-center text-white">
+                        <h1 class="display-3 fw-bold mb-4">El Futuro del Trabajo</h1>
+                        <p class="lead mb-4">Descubre las profesiones que transformarán el mundo</p>
+                        <a href="trabajos.html" class="btn btn-light btn-lg">Explorar Trabajos</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); height: 500px;">
+                <div class="d-flex align-items-center justify-content-center h-100">
+                    <div class="text-center text-white">
+                        <h1 class="display-3 fw-bold mb-4">Tecnología & Innovación</h1>
+                        <p class="lead mb-4">Únete a la revolución digital</p>
+                        <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#modalInfo">Más Info</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); height: 500px;">
+                <div class="d-flex align-items-center justify-content-center h-100">
+                    <div class="text-center text-white">
+                        <h1 class="display-3 fw-bold mb-4">Prepárate Ahora</h1>
+                        <p class="lead mb-4">Tu carrera comienza aquí</p>
+                        <a href="contacto.html" class="btn btn-dark btn-lg">Contactar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselMain" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselMain" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Trabajos Destacados</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-hover shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="icon-circle">💡</div>
+                            <h5 class="card-title mt-3">Especialista en IA</h5>
+                            <p class="card-text">Desarrolla y mantén sistemas de inteligencia artificial avanzada.</p>
+                            <span class="badge bg-primary">Tecnología</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-hover shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="icon-circle">🌍</div>
+                            <h5 class="card-title mt-3">Consultor de Sostenibilidad</h5>
+                            <p class="card-text">Guía empresas hacia un futuro más verde y sustentable.</p>
+                            <span class="badge bg-success">Medio Ambiente</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-hover shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="icon-circle">🔐</div>
+                            <h5 class="card-title mt-3">Experto en Ciberseguridad</h5>
+                            <p class="card-text">Protege datos y sistemas de amenazas digitales avanzadas.</p>
+                            <span class="badge bg-danger">Seguridad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalInfo" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">¿Por qué importa el futuro laboral?</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>El mundo laboral está transformándose rápidamente. La tecnología crea nuevas oportunidades y elimina otras. Es crucial estar preparado.</p>
+                    <p class="fw-bold text-primary">Nuestro objetivo es ayudarte a entender y prepararte para los trabajos del mañana.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="trabajos.html" class="btn btn-primary">Ver Trabajos</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2026 Trabajos del Futuro. Realizado por Celina Nayla Asturizaga Cadena</p>
+            
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

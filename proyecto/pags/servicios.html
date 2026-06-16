@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Trabajos del Futuro</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navbar corregido con logo -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../img/logo.png" alt="Logo Asturizaga">
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">sobre nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="trabajos.html">trabajos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="hero-section bg-success text-white py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Nuestros Servicios</h1>
+            <p class="lead">Herramientas y recursos para tu desarrollo profesional</p>
+        </div>
+    </div>
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">¿Qué Ofrecemos?</h2>
+                    <p class="lead mb-3">Contamos con una suite completa de servicios diseñados para prepararte hacia el futuro laboral.</p>
+                    <p>Desde consultoría personalizada hasta herramientas de autodiagnóstico, tenemos todo lo que necesitas para dar el siguiente paso en tu carrera.</p>
+                    <a href="contacto.html" class="btn btn-success btn-lg mt-3">Comienza Ahora</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="text-center">
+                        <div style="font-size: 5rem; animation: bounce 2s infinite;">
+                            🛠️
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Servicios Principales</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card card-hover h-100">
+                        <div class="card-body">
+                            <div class="icon-circle mb-3">📋</div>
+                            <h5 class="card-title fw-bold">Evaluación de Habilidades</h5>
+                            <p class="card-text">Test dinámico para identificar tus fortalezas y áreas de mejora. Recibe un reporte personalizado con recomendaciones.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Test adaptativo</li>
+                                <li>✓ Análisis detallado</li>
+                                <li>✓ Reporte PDF descargable</li>
+                            </ul>
+                            <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalServicio1">Más Información</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card card-hover h-100">
+                        <div class="card-body">
+                            <div class="icon-circle mb-3">👨‍🏫</div>
+                            <h5 class="card-title fw-bold">Mentorías Personalizadas</h5>
+                            <p class="card-text">Conecta con expertos de la industria para orientación uno a uno. Aprende de los profesionales que está creando el futuro.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Expertos certificados</li>
+                                <li>✓ Sesiones online flexible</li>
+                                <li>✓ Plan de desarrollo</li>
+                            </ul>
+                            <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalServicio2">Más Información</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card card-hover h-100">
+                        <div class="card-body">
+                            <div class="icon-circle mb-3">📚</div>
+                            <h5 class="card-title fw-bold">Cursos Especializados</h5>
+                            <p class="card-text">Programas de formación en tecnologías emergentes: IA, Blockchain, Ciberseguridad, Data Science y más.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Contenido actualizado</li>
+                                <li>✓ Certificados profesionales</li>
+                                <li>✓ Comunidad activa</li>
+                            </ul>
+                            <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalServicio3">Más Información</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card card-hover h-100">
+                        <div class="card-body">
+                            <div class="icon-circle mb-3">🤝</div>
+                            <h5 class="card-title fw-bold">Red de Empleadores</h5>
+                            <p class="card-text">Acceso exclusivo a bolsa de empleos con empresas que buscan talento para el futuro.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ 500+ empleadores registrados</li>
+                                <li>✓ Oportunidades globales</li>
+                                <li>✓ Entrevistas directas</li>
+                            </ul>
+                            <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalServicio4">Más Información</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Planes y Precios</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="card-title mb-0">Plan Básico</h5>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="display-6 fw-bold">$9.99</h2>
+                            <p class="text-muted">por mes</p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">✓ Acceso a catálogo</li>
+                                <li class="mb-2">✓ Evaluación inicial</li>
+                                <li class="mb-2">✓ Comunidad</li>
+                                <li class="text-muted">✗ Mentoría</li>
+                            </ul>
+                            <button class="btn btn-outline-primary w-100">Seleccionar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center shadow-lg" style="border: 2px solid #667eea; transform: scale(1.05);">
+                        <div class="card-header bg-gradient text-white">
+                            <h5 class="card-title mb-0">Plan Profesional</h5>
+                            <span class="badge bg-warning">Recomendado</span>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="display-6 fw-bold" style="color: #667eea;">$24.99</h2>
+                            <p class="text-muted">por mes</p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">✓ Todo del Plan Básico</li>
+                                <li class="mb-2">✓ 2 mentorías/mes</li>
+                                <li class="mb-2">✓ Cursos especializados</li>
+                                <li class="mb-2">✓ Soporte prioritario</li>
+                            </ul>
+                            <button class="btn btn-primary w-100">Seleccionar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm">
+                        <div class="card-header bg-dark text-white">
+                            <h5 class="card-title mb-0">Plan Empresarial</h5>
+                        </div>
+                        <div class="card-body">
+                            <h2 class="display-6 fw-bold">$99.99</h2>
+                            <p class="text-muted">por mes</p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">✓ Todo incluido</li>
+                                <li class="mb-2">✓ Mentorías ilimitadas</li>
+                                <li class="mb-2">✓ Acceso red empleadores</li>
+                                <li class="mb-2">✓ Asesor dedicado</li>
+                            </ul>
+                            <button class="btn btn-dark w-100">Contactar Ventas</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Lo que Dicen Nuestros Usuarios</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <p class="text-warning mb-2">⭐⭐⭐⭐⭐</p>
+                            <p class="card-text">"El curso me ayudó a cambiar de carrera en solo 3 meses. Ahora trabajo en IA como siempre soñé."</p>
+                            <p class="fw-bold">- Carlos Rodriguez</p>
+                            <p class="text-muted small">Ingeniero de IA</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <p class="text-warning mb-2">⭐⭐⭐⭐⭐</p>
+                            <p class="card-text">"La mentoría personalizada fue invaluable. Mi mentor me conectó con mi actual empleador."</p>
+                            <p class="fw-bold">- Ana Mengana</p>
+                            <p class="text-muted small">Especialista en Datos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <p class="text-warning mb-2">⭐⭐⭐⭐⭐</p>
+                            <p class="card-text">"Plataforma increíble. La comunidad es supportiva y los recursos son de excelente calidad."</p>
+                            <p class="fw-bold">- Diego Lopez</p>
+                            <p class="text-muted small">Experto en Ciberseguridad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="modal fade" id="modalServicio1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Evaluación de Habilidades</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Nuestro test adaptativo identifica tu perfil profesional y sugiere las mejores carreras para ti.</p>
+                    <p class="fw-bold">Incluye:</p>
+                    <ul>
+                        <li>Test de 50 preguntas adaptativas</li>
+                        <li>Análisis de inteligencias múltiples</li>
+                        <li>Reporte con recomendaciones</li>
+                        <li>Plan de desarrollo personalizado</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-primary">Solicitar Acceso</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalServicio2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Mentorías Personalizadas</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Aprende directamente de profesionales exitosos en el sector que te interesa.</p>
+                    <p class="fw-bold">Beneficios:</p>
+                    <ul>
+                        <li>Sesiones semanales de 1 hora</li>
+                        <li>Acceso a red de 200+ mentores</li>
+                        <li>Seguimiento de objetivos</li>
+                        <li>Certificado de mentoría</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-primary">Encontrar Mentor</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalServicio3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Cursos Especializados</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Formación completa en tecnologías del futuro con proyectos prácticos.</p>
+                    <p class="fw-bold">Cursos Disponibles:</p>
+                    <ul>
+                        <li>Inteligencia Artificial & Machine Learning</li>
+                        <li>Blockchain y Criptografía</li>
+                        <li>Ciberseguridad Avanzada</li>
+                        <li>Cloud Computing</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-primary">Explorar Cursos</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalServicio4" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Red de Empleadores</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Conecta directamente con empresas líderes en innovación.</p>
+                    <p class="fw-bold">Ventajas:</p>
+                    <ul>
+                        <li>Acceso a +500 vacantes exclusivas</li>
+                        <li>Entrevistas directas con reclutadores</li>
+                        <li>Empleadores de 25+ países</li>
+                        <li>Salarios competitivos</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-primary">Ver Oportunidades</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2026 Trabajos del Futuro. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

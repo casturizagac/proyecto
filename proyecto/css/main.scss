@@ -1,0 +1,667 @@
+$primary: #667eea;
+$secondary: #764ba2;
+$accent: #f093fb;
+$success: #11998e;
+$danger: #dc3545;
+$warning: #ffc107;
+$info: #17a2b8;
+$light: #f8f9fa;
+$dark: #2d3748;
+$text-dark: #333;
+$border-light: #e0e0e0;
+
+$font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-size-base: 1rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;
+
+$transition: all 0.3s ease;
+$transition-fast: all 0.15s ease;
+
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 15px rgba(0, 0, 0, 0.12);
+$shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.15);
+$shadow-xl: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+$border-radius-sm: 8px;
+$border-radius-md: 12px;
+$border-radius-lg: 15px;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: $font-family;
+    color: $text-dark;
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-color: #fff;
+}
+
+a {
+    transition: $transition;
+    text-decoration: none;
+    color: inherit;
+    
+    &:hover {
+        color: $primary;
+    }
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: $spacing-md;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: $spacing-md;
+}
+
+.navbar {
+    box-shadow: $shadow-md;
+    animation: slideDown 0.5s ease;
+    padding: $spacing-sm $spacing-md;
+    
+    &.bg-gradient {
+        background: linear-gradient(135deg, $primary 0%, $secondary 100%) !important;
+    }
+}
+
+.navbar-brand {
+    font-size: $font-size-xl;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: $transition;
+    
+    &:hover {
+        transform: scale(1.05);
+        color: #fff !important;
+    }
+}
+
+.nav-link {
+    transition: $transition;
+    font-weight: 500;
+    margin: 0 $spacing-xs;
+    
+    &:hover {
+        color: #ffd700 !important;
+        transform: translateY(-2px);
+    }
+    
+    &.active {
+        border-bottom: 2px solid #ffd700;
+    }
+}
+
+.navbar-toggler {
+    border: none;
+    
+    &:focus {
+        box-shadow: none;
+    }
+}
+
+.hero-section {
+    animation: fadeInDown 0.8s ease;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    padding: $spacing-xl $spacing-md;
+    
+    h1 {
+        animation: slideInLeft 0.6s ease;
+        margin-bottom: $spacing-lg;
+    }
+    
+    p {
+        animation: slideInRight 0.6s ease;
+        font-size: $font-size-lg;
+    }
+}
+
+.carousel {
+    box-shadow: $shadow-lg;
+}
+
+.carousel-item {
+    animation: fadeInUp 0.8s ease;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    transition: $transition;
+    
+    &:hover {
+        background: rgba(0, 0, 0, 0.6);
+    }
+}
+
+.card {
+    border: none;
+    border-radius: $border-radius-md;
+    overflow: hidden;
+    transition: $transition;
+    background: #fff;
+    box-shadow: $shadow-sm;
+    
+    &.card-hover {
+        cursor: pointer;
+        
+        &:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: $shadow-xl;
+            background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+            color: white;
+            
+            .badge {
+                filter: brightness(1.2);
+            }
+            
+            .icon-circle {
+                background: rgba(255, 255, 255, 0.3);
+                transform: scale(1.1);
+            }
+        }
+    }
+}
+
+.card-body {
+    padding: $spacing-lg;
+}
+
+.card-title {
+    margin-top: $spacing-md;
+    margin-bottom: $spacing-md;
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 2rem;
+    animation: bounce 2s infinite;
+    transition: $transition;
+}
+
+.galeria-card {
+    overflow: hidden;
+    position: relative;
+    transition: $transition;
+    
+    &:hover {
+        transform: scale(1.05);
+        box-shadow: $shadow-lg;
+    }
+}
+
+.img-placeholder {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: white;
+}
+
+.table {
+    border-collapse: collapse;
+    
+    &.table-hover tbody tr {
+        transition: $transition;
+        
+        &:hover {
+            background-color: $light !important;
+            transform: scale(1.01);
+        }
+    }
+    
+    &.table-striped tbody tr:nth-of-type(odd) {
+        background-color: rgba(0, 0, 0, 0.02);
+    }
+}
+
+.table-primary {
+    background: linear-gradient(135deg, $primary 0%, $secondary 100%) !important;
+    color: white;
+}
+
+.modal-content {
+    border: none;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-xl;
+    animation: slideInUp 0.4s ease;
+}
+
+.modal-header {
+    border-bottom: none;
+    padding: $spacing-lg;
+    
+    &.bg-primary {
+        background: linear-gradient(135deg, $primary 0%, $secondary 100%) !important;
+    }
+}
+
+.modal-body {
+    padding: $spacing-lg;
+}
+
+.modal-footer {
+    border-top: 1px solid $border-light;
+    padding: $spacing-md $spacing-lg;
+}
+
+.form-control,
+.form-select {
+    border: 2px solid $border-light;
+    border-radius: $border-radius-sm;
+    padding: $spacing-sm;
+    transition: $transition;
+    font-size: 0.95rem;
+    
+    &:focus {
+        border-color: $primary;
+        box-shadow: 0 0 0 0.2rem rgba($primary, 0.25);
+    }
+    
+    &::placeholder {
+        color: #999;
+    }
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: $spacing-xs;
+    color: $text-dark;
+}
+
+.invalid-feedback {
+    display: block;
+    color: $danger;
+    font-size: 0.875rem;
+    margin-top: $spacing-xs;
+}
+
+.btn {
+    border-radius: $border-radius-sm;
+    font-weight: 600;
+    padding: $spacing-sm $spacing-md;
+    transition: $transition;
+    border: none;
+    cursor: pointer;
+    
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: $shadow-md;
+    }
+    
+    &.btn-primary {
+        background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+        color: white;
+        
+        &:hover {
+            box-shadow: 0 5px 20px rgba($primary, 0.4);
+            color: white;
+        }
+    }
+    
+    &.btn-success {
+        background: linear-gradient(135deg, $success 0%, #38ef7d 100%);
+        color: white;
+        
+        &:hover {
+            box-shadow: 0 5px 20px rgba($success, 0.4);
+            color: white;
+        }
+    }
+    
+    &.btn-light {
+        color: white;
+        
+        &:hover {
+            transform: scale(1.05);
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+    }
+    
+    &.btn-lg {
+        padding: 12px 24px;
+        font-size: $font-size-lg;
+    }
+}
+
+.about-card {
+    padding: $spacing-lg;
+    border-radius: $border-radius-md;
+    background: white;
+    transition: $transition;
+    box-shadow: $shadow-md;
+    
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: $shadow-lg;
+    }
+}
+
+.list-group-item {
+    border: none;
+    background: transparent;
+    padding: $spacing-sm 0;
+    border-bottom: 1px solid $border-light;
+    
+    &:last-child {
+        border-bottom: none;
+    }
+}
+
+.stats-box {
+    padding: $spacing-lg;
+    border-radius: $border-radius-md;
+    transition: $transition;
+    animation: fadeInUp 0.6s ease;
+    
+    &:hover {
+        transform: scale(1.08);
+    }
+    
+    h3 {
+        color: inherit;
+        margin-bottom: $spacing-sm;
+    }
+}
+
+.team-card {
+    border: none;
+    transition: $transition;
+    overflow: hidden;
+    position: relative;
+    box-shadow: $shadow-sm;
+    
+    &:hover {
+        transform: translateY(-10px);
+        box-shadow: $shadow-lg;
+    }
+}
+
+.team-avatar {
+    font-size: 4rem;
+    padding: $spacing-md;
+    background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+    text-align: center;
+}
+
+.contact-info {
+    background: white;
+    padding: $spacing-lg;
+    border-radius: $border-radius-md;
+    box-shadow: $shadow-md;
+    position: sticky;
+    top: 100px;
+}
+
+.contact-item {
+    border-bottom: 1px solid $border-light;
+    padding-bottom: $spacing-md;
+    margin-bottom: $spacing-md;
+    
+    &:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+    }
+    
+    h5 {
+        color: $primary;
+        margin-bottom: $spacing-xs;
+    }
+}
+
+.contact-form {
+    box-shadow: $shadow-md;
+    animation: slideInRight 0.6s ease;
+    border-radius: $border-radius-md;
+}
+
+.feature-box {
+    padding: $spacing-lg;
+    background: white;
+    border-radius: $border-radius-md;
+    transition: $transition;
+    box-shadow: $shadow-md;
+    
+    &:hover {
+        transform: translateY(-8px);
+        box-shadow: $shadow-lg;
+    }
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: $spacing-md;
+    animation: bounce 2s infinite;
+}
+
+footer {
+    margin-top: auto;
+    background: linear-gradient(135deg, $dark 0%, #1a202c 100%);
+    transition: $transition;
+    padding: $spacing-lg $spacing-md;
+    
+    p {
+        margin: 0;
+        font-size: 0.95rem;
+    }
+    
+    a {
+        color: #ffd700;
+        
+        &:hover {
+            color: white;
+            text-decoration: underline;
+        }
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.text-primary {
+    color: $primary !important;
+}
+
+.text-secondary {
+    color: $secondary !important;
+}
+
+.bg-light {
+    background-color: $light !important;
+}
+
+.bg-dark {
+    background-color: $dark !important;
+}
+
+.shadow-sm {
+    box-shadow: $shadow-sm !important;
+}
+
+.shadow {
+    box-shadow: $shadow-md !important;
+}
+
+.shadow-lg {
+    box-shadow: $shadow-lg !important;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 150px;
+        padding: $spacing-lg $spacing-sm;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    .card-hover:hover {
+        transform: translateY(-5px) scale(1.01);
+    }
+    
+    .contact-info {
+        position: static;
+        margin-bottom: $spacing-lg;
+    }
+    
+    .carousel {
+        min-height: 300px;
+    }
+    
+    .navbar {
+        padding: $spacing-sm;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 1.2rem;
+    }
+    
+    .table {
+        font-size: 0.85rem;
+    }
+    
+    .contact-form {
+        padding: $spacing-md !important;
+    }
+    
+    .btn {
+        padding: 10px 16px;
+    }
+    
+    .btn-lg {
+        padding: 10px 16px;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Trabajos del Futuro</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navbar corregido con logo -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../img/logo.png" alt="Logo Asturizaga">
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">sobre nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="trabajos.html">trabajos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-section bg-warning text-white py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Contacto</h1>
+            <p class="lead">¿Preguntas? Estamos aquí para ayudarte</p>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-info">
+                        <h3 class="fw-bold mb-4">Información de Contacto</h3>
+                        
+                        <div class="contact-item mb-4">
+                            <h5>📍 Ubicación</h5>
+                            <p>La Paz, Bolivia</p>
+                        </div>
+
+                        <div class="contact-item mb-4">
+                            <h5>📧 Email</h5>
+                            <p><a href="celina:casturizagac@fcpn.edu.bo">casturizagac@fcpn.edu.bo</a></p>
+                        </div>
+
+                        <div class="contact-item mb-4">
+                            <h5>📱 Teléfono</h5>
+                            <p>+591 72561996</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="contact-form bg-light p-4 rounded">
+                        <h3 class="fw-bold mb-4">Envíanos un Mensaje</h3>
+                        <form id="formContacto" class="needs-validation" novalidate>
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="nombre" class="form-label">Nombre Completo</label>
+                                    <input type="text" class="form-control" id="nombre" required>
+                                    <div class="invalid-feedback">Ingresa tu nombre</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                    <div class="invalid-feedback">Ingresa un email válido</div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="asunto" class="form-label">Asunto</label>
+                                <input type="text" class="form-control" id="asunto" required>
+                                <div class="invalid-feedback">Ingresa el asunto</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="categoria" class="form-label">Categoría</label>
+                                <select class="form-select" id="categoria" required>
+                                    <option value="">-- Selecciona una categoría --</option>
+                                    <option value="consulta">Consulta General</option>
+                                    <option value="soporte">Soporte Técnico</option>
+                                    <option value="asociacion">Asociación Laboral</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                                <div class="invalid-feedback">Selecciona una categoría</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="5" required></textarea>
+                                <div class="invalid-feedback">Escribe un mensaje</div>
+                            </div>
+
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="terminos" required>
+                                <label class="form-check-label" for="terminos">
+                                    Acepto los términos y condiciones
+                                </label>
+                                <div class="invalid-feedback">Debes aceptar los términos</div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg w-100">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">¿Por qué elegirnos?</h2>
+            <div class="row text-center g-4">
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-icon">⚡</div>
+                        <h5 class="fw-bold">Respuesta Rápida</h5>
+                        <p class="text-muted">Respondemos en 24 horas</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-icon">🎯</div>
+                        <h5 class="fw-bold">Expertos</h5>
+                        <p class="text-muted">Profesionales especializados</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-icon">🌐</div>
+                        <h5 class="fw-bold">Global</h5>
+                        <p class="text-muted">Servicio en múltiples idiomas</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <div class="feature-icon">💪</div>
+                        <h5 class="fw-bold">Confiable</h5>
+                        <p class="text-muted">15+ años de experiencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2026 Trabajos del Futuro. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

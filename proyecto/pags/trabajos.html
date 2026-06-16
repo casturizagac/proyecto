@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajos del Futuro - Catálogo</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../img/logo.png" alt="Logo Asturizaga">
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">sobre nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="trabajos.html">trabajos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="hero-section bg-primary text-white py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Explorar Trabajos</h1>
+            <p class="lead">Descubre las 10 profesiones más demandadas del futuro</p>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="mb-4 fw-bold">Tabla Dinámmica de Profesiones</h2>
+            <div class="table-responsive">
+                <table class="table table-hover table-striped">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Profesión</th>
+                            <th>Sector</th>
+                            <th>Demanda</th>
+                            <th>Salario Base</th>
+                            <th>Requisitos</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaTrabajo">
+                        <tr>
+                            <td><strong>Ingeniero de IA</strong></td>
+                            <td>Tecnología</td>
+                            <td><span class="badge bg-danger">Muy Alta</span></td>
+                            <td>$80,000 - $150,000</td>
+                            <td>Grado en CS, Machine Learning</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Especialista en Datos</strong></td>
+                            <td>Big Data</td>
+                            <td><span class="badge bg-danger">Muy Alta</span></td>
+                            <td>$70,000 - $130,000</td>
+                            <td>Estadística, Python, SQL</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Desarrollador Blockchain</strong></td>
+                            <td>Criptografía</td>
+                            <td><span class="badge bg-warning">Alta</span></td>
+                            <td>$75,000 - $140,000</td>
+                            <td>Criptografía, Solidity</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Especialista en Ciberseguridad</strong></td>
+                            <td>Seguridad</td>
+                            <td><span class="badge bg-danger">Muy Alta</span></td>
+                            <td>$85,000 - $160,000</td>
+                            <td>Seguridad Ofensiva/Defensiva</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Consultor de Sostenibilidad</strong></td>
+                            <td>Medio Ambiente</td>
+                            <td><span class="badge bg-warning">Alta</span></td>
+                            <td>$60,000 - $110,000</td>
+                            <td>Grado en Ambientales</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <button class="btn btn-success mt-3" data-bs-toggle="modal" data-bs-target="#modalAgregar">+ Agregar Profesión</button>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-5 fw-bold text-center">Galería de Trabajos</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm galeria-card">
+                        <img src="https://imgs.search.brave.com/XQ1GnexPNB6oaFfguz8q602a9PaOJED6m9CwwEyDLqY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9lbG9y/ZGVubXVuZGlhbC5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjMvMDQvcXVlLWVz/LWludGVsaWdlbmNp/YS1hcnRpZmljaWFs/LmpwZw" class="card-img-top img-placeholder" alt="IA">
+                        <div class="card-body">
+                            <h5 class="card-title">Inteligencia Artificial</h5>
+                            <p class="card-text">El futuro está aquí</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm galeria-card">
+                        <img src="https://imgs.search.brave.com/tVyrqZiKnBiOd3sWB0-d94_f64y6HPvdvMhAqPyEIcM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNTIv/Njk4LzE3MC9zbWFs/bC9jb25jZXB0cy1k/YXRhLWFuYWx5c2lz/LWFuZC1kYXRhYmFz/ZS1zeXN0ZW1zLXBo/b3RvLmpwZw" class="card-img-top img-placeholder" alt="Datos">
+                        <div class="card-body">
+                            <h5 class="card-title">Análisis de Datos</h5>
+                            <p class="card-text">Información es poder</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm galeria-card">
+                        <img src="https://imgs.search.brave.com/Xoq2RHmjdzcqMlXGynaiSARO552PQ0CXVJLPCJzJao8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjAy/MDE1NzY2NC9lcy9m/b3RvL3JlZC1kZS1j/aWJlcnNlZ3VyaWRh/ZC1jb25jZXB0by1k/ZS1jaWJlcnNlZ3Vy/aWRhZC10ZWNub2xv/ZyVDMyVBRGEtZGUt/c2VndXJpZGFkLWRl/LXJlZC1nbG9iYWwt/bGEuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPU9TWEVjcHZi/eHZ0MzNIblV5MDJa/Zm9EcDUwQ1BoaHB6/UVpyZzEyNW5BSVU9" class="card-img-top img-placeholder" alt="Seguridad">
+                        <div class="card-body">
+                            <h5 class="card-title">Ciberseguridad</h5>
+                            <p class="card-text">Protege el futuro digital</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="modal fade" id="modalAgregar" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">Agregar Nueva Profesión</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="formTrabajo">
+                        <input type="text" class="form-control mb-2" id="nombreTrabajo" placeholder="Nombre del trabajo" required>
+                        <input type="text" class="form-control mb-2" id="sectorTrabajo" placeholder="Sector" required>
+                        <input type="text" class="form-control mb-2" id="salarioTrabajo" placeholder="Salario estimado" required>
+                        <button type="submit" class="btn btn-success w-100">Agregar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2026 Trabajos del Futuro. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>
